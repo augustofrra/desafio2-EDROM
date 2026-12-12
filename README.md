@@ -30,4 +30,4 @@ python conferir.py 1
 python conferir.py 2
 ```
 
-Os scripts em `graficos/` documentam a geração dos gráficos e usam os CSVs originais do kit.
+O script `graficos/desafio2_grafico.py` documenta a análise do Desafio 2 e usa o CSV original do kit.
